@@ -8,6 +8,8 @@
 
 # Overview ❓ 
 
+Our final project involved building medium-sized enterprise from scratch for a client over the course of three weeks. 
+
 # Infrastructure 🏘️  
 ## Overview of Infrastructure 📑 
 
