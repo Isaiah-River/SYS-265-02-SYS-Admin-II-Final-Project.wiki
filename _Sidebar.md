@@ -1,19 +1,19 @@
-# Home
-### Milestones
-* Milestone 1
-* Milestone 2
-* Milestone 3
-### VM Configurations
-* FW01
-* DOCKER01
-* DHCP01
-* DHCP02
-* DC01
-* DC02
-* MGMT01
-* MGMt02
-* WKS01
-* WKS02 
-* DFS01
-* DFS02
-* UTIL01
+# [Home](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II-Final-Project/wiki)
+### [Milestones](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II-Final-Project/wiki#milestones-)
+* [Milestone 1](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II-Final-Project/wiki/Milestone-1)
+* [Milestone 2](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II-Final-Project/wiki/Milestone-2)
+* [Milestone 3](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II-Final-Project/wiki/Milestone-3)
+### [VM Configurations](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II-Final-Project/wiki#overview-of-infrastructure-)
+* [FW01](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II-Final-Project/wiki/FW01)
+* [DOCKER01](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II-Final-Project/wiki/DOCKER01)
+* [DHCP01](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II-Final-Project/wiki/DHCP01)
+* [DHCP02](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II-Final-Project/wiki/DHCP02)
+* [DC01](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II-Final-Project/wiki/DC01)
+* [DC02](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II-Final-Project/wiki/DC02)
+* [MGMT01](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II-Final-Project/wiki/MGMT01)
+* [MGMT02](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II-Final-Project/wiki/MGMT02)
+* [WKS01](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II-Final-Project/wiki/WKS01)
+* [WKS02 ](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II-Final-Project/wiki/WKS02)
+* [DFS01](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II-Final-Project/wiki/DFS01)
+* [DFS02](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II-Final-Project/wiki/DC02)
+* [UTIL01](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II-Final-Project/wiki/UTIL01)
