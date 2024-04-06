@@ -16,7 +16,7 @@ Our final project involved building medium-sized enterprise from scratch for a c
 | Hostname | LAN IP           | Description                                       | Notes                                                              |
 |----------|------------------|---------------------------------------------------|--------------------------------------------------------------------|
 | FW01     | 172.16.1.2       | PFSense Firewall between SYS265-WAN and GROUP-LAN | WAN on 10.0.17.77 LAN on 172.16.1.2 WAN Assignments                |
-| DOCKER   | 172.16.1.5       | Ubuntu                                            | Docker Dockerized CMS                                              |
+| DOCKER01   | 172.16.1.5       | Ubuntu                                            | Docker Dockerized CMS                                              |
 | DHCP01   | 172.16.1.10      | CentOS 7                                          | Redundant DHCP Controlled by Ansible via SSH/RSA Keys              |
 | DHCP02   | 172.16.1.11      | CentOS 7                                          | Redundant DHCP  Controlled by Ansible via SSH/RSA Keys             |
 | DC01     | 172.16.1.12      | Server 2019 Core                                  | Redundant ADDS and DNS Services                                    |
