@@ -30,6 +30,9 @@ Our final project involved building medium-sized enterprise from scratch for a c
 | UTIL01   | 172.16.1.15      | CentOS 7                                          | Domain Joined                                                      |
 
 ## Network Diagram 🌐 
+
+![Network Diagram drawio (1)](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II-Final-Project/assets/122812369/fc97a297-c87b-4d55-aa72-f3ddc22611d8)
+
 # Milestones 📝 
 # RVTM ☑️ 
 
